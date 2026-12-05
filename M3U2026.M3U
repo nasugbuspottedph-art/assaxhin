@@ -1,5 +1,59 @@
 #EXTM3U @JAKE
-
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | NICK JUNIOR | MULTI-AUDIO" tvg-logo="https://i.ibb.co/D8wt4bp/download.png" group-title="KIDS",KIDS | NICK JUNIOR | MULTI-AUDIO
+http://skysmt.com:8080/live/23839393939944/3838494958/67095.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | KUNG FU PANDA" tvg-logo="https://i.ibb.co/8bGwtwk/download-27.png" group-title="KIDS",KIDS | KUNG FU PANDA
+http://skysmt.com:8080/live/23839393939944/3838494958/67148.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | SHINCHAN | HINDI" tvg-logo="https://i.ibb.co/GsCFt4Q/download-12.png" group-title="KIDS",KIDS | SHINCHAN | HINDI
+http://skysmt.com:8080/live/23839393939944/3838494958/67134.ts
+#EXTINF:-1 tvg-id="" tvg-name="US | DISNEY INTERNATIONAL | 4K" tvg-logo="https://i.ibb.co/pwnfMQW/download-20.png" group-title="USA | KIDS",US | DISNEY INTERNATIONAL | 4K
+http://skysmt.com:8080/live/23839393939944/3838494958/67119.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | DISNEY JUNIOR | MULTI-AUDIO" tvg-logo="https://i.ibb.co/Rbn790W/download-7.png" group-title="KIDS",KIDS | DISNEY JUNIOR | MULTI-AUDIO
+http://skysmt.com:8080/live/23839393939944/3838494958/67195.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | HUNGAMA [Multi-Audio]" tvg-logo="https://i.ibb.co/5cSwVYG/download-18-1.png" group-title="KIDS",KIDS | HUNGAMA [Multi-Audio]
+http://skysmt.com:8080/live/23839393939944/3838494958/67122.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | STORY | HINDI" tvg-logo="https://i.ibb.co/QYV3R0F/download-9.png" group-title="KIDS",KIDS | STORY | HINDI
+http://skysmt.com:8080/live/23839393939944/3838494958/67168.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | SHAPE RHYMES | ENGLISH" tvg-logo="https://i.ibb.co/y60Lp8Y/download-11.png" group-title="KIDS",KIDS | SHAPE RHYMES | ENGLISH
+http://skysmt.com:8080/live/23839393939944/3838494958/67135.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | SAMURAI JACK" tvg-logo="https://i.ibb.co/dt0gL0J/download-7.png" group-title="USA | KIDS",USA | SAMURAI JACK
+http://skysmt.com:8080/live/23839393939944/3838494958/67136.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | SONY YAY | HINDI" tvg-logo="https://i.ibb.co/S37j9qy/download-31.png" group-title="KIDS",KIDS | SONY YAY | HINDI
+http://skysmt.com:8080/live/23839393939944/3838494958/67094.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | SONIC | MULTI-AUDIO" tvg-logo="https://i.ibb.co/S37j9qy/download-31.png" group-title="KIDS",KIDS | SONIC | MULTI-AUDIO
+http://skysmt.com:8080/live/23839393939944/3838494958/67096.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | POPEYE THE SAILOR MAN" tvg-logo="https://i.ibb.co/fXTTBnZ/download-6.png" group-title="USA | KIDS",USA | POPEYE THE SAILOR MAN
+http://skysmt.com:8080/live/23839393939944/3838494958/67137.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | MASH AND BEAR | ENGLISH" tvg-logo="https://i.ibb.co/9YQrXqw/download-4-1.png" group-title="KIDS",KIDS | MASH AND BEAR | ENGLISH
+http://skysmt.com:8080/live/23839393939944/3838494958/67183.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | CHU CHU TV | ENGLISH" tvg-logo="https://i.ibb.co/QK78MQg/download-5.png" group-title="KIDS",KIDS | CHU CHU TV | ENGLISH
+http://skysmt.com:8080/live/23839393939944/3838494958/67184.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | MR BEAN" tvg-logo="https://i.ibb.co/sCsDgKF/download-32.png" group-title="USA | KIDS",USA | MR BEAN
+http://skysmt.com:8080/live/23839393939944/3838494958/67181.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | DUCK TALES" tvg-logo="https://i.ibb.co/rwXxKRf/download-23.png" group-title="USA | KIDS",USA | DUCK TALES
+http://skysmt.com:8080/live/23839393939944/3838494958/67153.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | DUCK TALES CLASSIC" tvg-logo="https://i.ibb.co/rwXxKRf/download-23.png" group-title="USA | KIDS",USA | DUCK TALES CLASSIC
+http://skysmt.com:8080/live/23839393939944/3838494958/67154.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | BABY TOOT" tvg-logo="https://i.ibb.co/F8ggw2B/download-10.png" group-title="USA | KIDS",USA | BABY TOOT
+http://skysmt.com:8080/live/23839393939944/3838494958/67169.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | CN HD+ | HINDI" tvg-logo="https://i.ibb.co/cY7y9Zr/download-15.png" group-title="KIDS",KIDS | CN HD+ | HINDI
+http://skysmt.com:8080/live/23839393939944/3838494958/67126.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | BABAY BAO PANDA HD" tvg-logo="https://i.ibb.co/pykmgNq/download-13.png" group-title="KIDS",KIDS | BABAY BAO PANDA HD
+http://skysmt.com:8080/live/23839393939944/3838494958/67173.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | BOB THE TRAIN" tvg-logo="https://i.ibb.co/Wp3B49z/download-2-4.png" group-title="USA | KIDS",USA | BOB THE TRAIN
+http://skysmt.com:8080/live/23839393939944/3838494958/67179.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | HICKORY DICKORY DOCK" tvg-logo="https://i.ibb.co/YQxzBNs/download-12.png" group-title="USA | KIDS",USA | HICKORY DICKORY DOCK
+http://skysmt.com:8080/live/23839393939944/3838494958/67171.ts
+#EXTINF:-1 tvg-id="" tvg-name="KIDS | BEN 10 OMNIVERSE | HINDI" tvg-logo="https://i.ibb.co/k1TgwN2/download-16.png" group-title="KIDS",KIDS | BEN 10 OMNIVERSE | HINDI
+http://skysmt.com:8080/live/23839393939944/3838494958/67158.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | PEPPA PIG" tvg-logo="https://i.ibb.co/KFP2R5x/download-4.png" group-title="USA | KIDS",USA | PEPPA PIG
+http://skysmt.com:8080/live/23839393939944/3838494958/67140.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | PEPPA PIG 2" tvg-logo="https://i.ibb.co/KFP2R5x/download-4.png" group-title="USA | KIDS",USA | PEPPA PIG 2
+http://skysmt.com:8080/live/23839393939944/3838494958/67139.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | PAW PETROL" tvg-logo="https://i.ibb.co/J79jVqj/download-21.png" group-title="USA | KIDS",USA | PAW PETROL
+http://skysmt.com:8080/live/23839393939944/3838494958/67145.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | PAW PETROL TOY STORY" tvg-logo="https://i.ibb.co/zr1ZQxg/download.png" group-title="USA | KIDS",USA | PAW PETROL TOY STORY
+http://skysmt.com:8080/live/23839393939944/3838494958/67144.ts
+#EXTINF:-1 tvg-id="" tvg-name="USA | PAW PETROL UNBOXING TOY" tvg-logo="https://i.ibb.co/zr1ZQxg/download.png" group-title="USA | KIDS",USA | PAW PETROL UNBOXING TOY
 #EXTINF:-1 tvg-id="" tvg-name="KIDS | ANIMAL RHMYES | ENGLISH" tvg-logo="https://i.ibb.co/PF8MWL7/images.png" group-title="KIDS",KIDS | ANIMAL RHMYES | ENGLISH
 http://skysmt.com:8080/live/23839393939944/3838494958/67163.ts
 #EXTINF:-1 tvg-id="" tvg-name="KIDS | NUMBER RHMYES | ENGLISH" tvg-logo="https://i.ibb.co/PcS85HT/download-2-4.png" group-title="KIDS",KIDS | NUMBER RHMYES | ENGLISH
